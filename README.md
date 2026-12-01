@@ -1,6 +1,6 @@
 computer nano engineering @ university of alberta 
 
-mle intern @ [Tandem](https://tandemai.io/)
+prev mle intern @ [Tandem](https://tandemai.io/), [Solidworks](https://www.solidworks.com/) and backend intern @ [CIBC]([https://tandemai.io/](https://www.cibc.com/en/personal-banking.html))
 
 Interested in LLM internals, and applied ML systems.
 
